@@ -15,4 +15,5 @@ This rules are meant to maintain a cohesive styling pattern accross the whole pr
 
 ## Line breaks
 - All files must end with a single empty line.
-- Classes will add a line break between their last method and the closing bracket or next block.
+- Methods must be separated by a single line break, except constructor/destructor methods in their definition only.
+- Classes will add a line break between their last public method and the private block, but not from the last private method and the closing bracket.
