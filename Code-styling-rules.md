@@ -1,0 +1,18 @@
+This rules are meant to maintain a cohesive styling pattern accross the whole project, to make any part of the codebase equally easily readable.
+**WARNING: this list is a work in progress, some rules being applied might not show up here.**
+
+## Indentation
+- The project is indented with tabs, which allows each developer to set the desired tab size without affecting others.
+- Only yaml files will be indented with spaces as it is required by the file format, using 2 spaces per indentation in that case.
+
+## Line lenght
+- By default, lines should not be longer than 80 characters, with a margin of error of around 5 characters, as this rule is not very strictly enforced right now. As of now, the use of this margin is left to the decision of the developer.
+
+## Class structure
+- Classes will always define first the public methods, and then the private ones.
+- All classes must contain a class doxygen docstring.
+- All non-override methods of a class must contain a method doxygen docstring.
+
+## Line breaks
+- All files must end with a single empty line.
+- Classes will add a line break between their last method and the closing bracket or next block.
