@@ -16,4 +16,5 @@ This rules are meant to maintain a cohesive styling pattern accross the whole pr
 ## Line breaks
 - All files must end with a single empty line.
 - Methods must be separated by a single line break, except constructor/destructor methods in their definition only.
+- Method/function parameters will either be separated into lines (one line per parameter) or all of them into the same line than the method definition, preferrably the latter one, if space allows for it.
 - Classes will add a line break between their last public method and the private block, but not from the last private method and the closing bracket.
