@@ -1,6 +1,11 @@
 This rules are meant to maintain a cohesive styling pattern accross the whole project, to make any part of the codebase equally easily readable.
 **WARNING: this list is a work in progress, some rules being applied might not show up here.**
 
+# Base template
+For the base rules, this project will be using [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines).
+
+There are additional rules for the cases where the base rules are ambiguous, or even if we have decided to override any of them for any particular reason.
+
 ## Indentation
 - The project is indented with tabs, which allows each developer to set the desired tab size without affecting others.
 - Only yaml files will be indented with spaces as it is required by the file format, using 2 spaces per indentation in that case.
