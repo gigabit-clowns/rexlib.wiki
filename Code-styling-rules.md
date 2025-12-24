@@ -4,7 +4,7 @@ This rules are meant to maintain a cohesive styling pattern accross the whole pr
 # Base template
 For the base rules, this project will be using [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines).
 
-There are additional rules for the cases where the base rules are ambiguous, or even if we have decided to override any of them for any particular reason.
+There are additional rules for the cases where the base rules are ambiguous, or even if we have decided to override any of them for any particular reason. Those rules are stated below:
 
 ## Indentation
 - The project is indented with tabs, which allows each developer to set the desired tab size without affecting others.
